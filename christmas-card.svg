@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Merry Christmas winter postcard</title>
+  <desc id="desc">A pale blue glowing Christmas tree stands in falling snow beneath a bright star.</desc>
+
+  <defs>
+    <radialGradient id="skyGlow" cx="50%" cy="42%" r="62%">
+      <stop offset="0" stop-color="#102c3d"/>
+      <stop offset="0.32" stop-color="#071923"/>
+      <stop offset="0.72" stop-color="#02090e"/>
+      <stop offset="1" stop-color="#000305"/>
+    </radialGradient>
+    <radialGradient id="treeHaze">
+      <stop offset="0" stop-color="#b8f4ff" stop-opacity=".22"/>
+      <stop offset=".45" stop-color="#66cdf5" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#2c9dd0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cceff6" stop-opacity=".3"/>
+      <stop offset=".2" stop-color="#70acc3" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#061118"/>
+    </linearGradient>
+    <linearGradient id="treeLine" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#73d5f4" stop-opacity=".2"/>
+      <stop offset=".58" stop-color="#c9f7ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="wideGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="snowBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="800" height="1000" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="800" height="1000" fill="#000304"/>
+    <rect width="800" height="1000" fill="url(#skyGlow)"/>
+
+    <g fill="#ddfaff">
+      <circle cx="74" cy="92" r="1.8" opacity=".7"/>
+      <circle cx="138" cy="174" r="1" opacity=".45"/>
+      <circle cx="204" cy="78" r="1.5" opacity=".58"/>
+      <circle cx="278" cy="142" r="1" opacity=".34"/>
+      <circle cx="365" cy="64" r="1.2" opacity=".52"/>
+      <circle cx="464" cy="112" r="1" opacity=".42"/>
+      <circle cx="552" cy="58" r="1.8" opacity=".6"/>
+      <circle cx="620" cy="154" r="1.2" opacity=".44"/>
+      <circle cx="708" cy="88" r="1.5" opacity=".58"/>
+      <circle cx="748" cy="218" r="1" opacity=".42"/>
+      <circle cx="102" cy="306" r="1.2" opacity=".38"/>
+      <circle cx="662" cy="318" r="1.5" opacity=".4"/>
+      <circle cx="52" cy="532" r="1" opacity=".32"/>
+      <circle cx="748" cy="520" r="1.2" opacity=".34"/>
+    </g>
+
+    <g fill="#d8f7ff" filter="url(#snowBlur)">
+      <circle cx="112" cy="244" r="4.2" opacity=".24"/>
+      <circle cx="258" cy="376" r="5.8" opacity=".16"/>
+      <circle cx="584" cy="284" r="5.2" opacity=".18"/>
+      <circle cx="702" cy="414" r="3.8" opacity=".2"/>
+      <circle cx="86" cy="630" r="7" opacity=".13"/>
+      <circle cx="668" cy="684" r="6" opacity=".15"/>
+    </g>
+
+    <path d="M0 657 96 604l82 42 102-74 98 73 86-53 126 72 118-43 92 53v98H0Z" fill="#07151d"/>
+    <path d="M0 699 105 650l87 36 101-61 87 64 121-48 121 54 91-31 87 39v77H0Z" fill="#0b202a" opacity=".92"/>
+    <path d="M0 764c142-49 240-51 382-11 151 43 266 21 418-25v272H0Z" fill="url(#ground)"/>
+    <path d="M0 838c160-56 278-49 410-11 144 42 262 47 390-13" fill="none" stroke="#c4f1fa" stroke-opacity=".18" stroke-width="3"/>
+
+    <ellipse cx="400" cy="688" rx="250" ry="84" fill="url(#treeHaze)"/>
+    <ellipse cx="400" cy="690" rx="155" ry="40" fill="none" stroke="#bdf3ff" stroke-opacity=".16" stroke-width="2"/>
+    <ellipse cx="400" cy="706" rx="232" ry="58" fill="none" stroke="#7ad5f1" stroke-opacity=".12" stroke-width="2"/>
+
+    <g opacity=".86" fill="#dffcff">
+      <path d="M400 173 574 634 400 677 226 634Z" fill="#6ed5f1" opacity=".035"/>
+    </g>
+
+    <g fill="none" stroke="url(#treeLine)" stroke-linecap="round">
+      <path d="M400 177c-50 62-72 88-81 124 39-11 93-20 145-12-51 24-95 43-126 81 53-20 113-28 175-14-55 30-111 53-154 104 66-27 130-38 198-21-69 36-130 67-182 130 79-30 146-41 222-22-72 41-130 82-168 148 67-27 128-45 196-35" stroke-width="11" opacity=".1"/>
+      <path d="M400 177c-45 61-72 105-100 153 44-20 98-30 154-18-48 32-86 64-119 112 49-23 108-34 170-19-49 35-92 72-129 127 54-26 111-36 175-20-52 41-96 84-130 141 58-28 119-38 184-20" stroke-width="3.2"/>
+      <path d="M400 177c-57 76-87 127-117 178 69-25 128-31 192-17-55 40-100 79-138 132 68-26 135-33 197-14-61 42-109 88-146 148 73-28 142-37 210-16" stroke-opacity=".5" stroke-width="1.5"/>
+    </g>
+
+    <g fill="#dffcff">
+      <circle cx="315" cy="359" r="2.5"/><circle cx="340" cy="323" r="1.4"/><circle cx="374" cy="298" r="2"/><circle cx="420" cy="281" r="1.5"/>
+      <circle cx="458" cy="315" r="2.4"/><circle cx="290" cy="430" r="1.7"/><circle cx="333" cy="399" r="2.8"/><circle cx="388" cy="381" r="1.4"/>
+      <circle cx="448" cy="405" r="2.2"/><circle cx="499" cy="437" r="1.5"/><circle cx="267" cy="501" r="2.5"/><circle cx="318" cy="470" r="1.8"/>
+      <circle cx="373" cy="454" r="2.8"/><circle cx="431" cy="463" r="1.5"/><circle cx="488" cy="486" r="2.2"/><circle cx="541" cy="517" r="1.5"/>
+      <circle cx="247" cy="577" r="2.2"/><circle cx="303" cy="548" r="1.6"/><circle cx="362" cy="535" r="2.7"/><circle cx="426" cy="546" r="1.5"/>
+      <circle cx="489" cy="562" r="2.6"/><circle cx="548" cy="584" r="1.8"/><circle cx="227" cy="646" r="2.7"/><circle cx="291" cy="620" r="1.7"/>
+      <circle cx="354" cy="608" r="2.4"/><circle cx="420" cy="614" r="1.5"/><circle cx="482" cy="625" r="2.6"/><circle cx="555" cy="654" r="1.8"/>
+    </g>
+
+    <g>
+      <circle cx="570" cy="394" r="8" fill="#ffe4a0" opacity=".92"/>
+      <circle cx="570" cy="394" r="17" fill="#ffd77a" opacity=".12" filter="url(#softGlow)"/>
+      <circle cx="266" cy="500" r="7" fill="#9fe9ff"/>
+      <circle cx="266" cy="500" r="16" fill="#6fddff" opacity=".14" filter="url(#softGlow)"/>
+      <circle cx="510" cy="558" r="8" fill="#ffe0a0"/>
+      <circle cx="510" cy="558" r="18" fill="#ffd67a" opacity=".12" filter="url(#softGlow)"/>
+      <circle cx="332" cy="614" r="7" fill="#9deeff"/>
+      <circle cx="332" cy="614" r="16" fill="#77dfff" opacity=".12" filter="url(#softGlow)"/>
+    </g>
+
+    <g transform="translate(400 144)">
+      <circle r="78" fill="#7bdcff" opacity=".08" filter="url(#wideGlow)"/>
+      <circle r="29" fill="#dffbff" opacity=".2" filter="url(#softGlow)"/>
+      <g stroke="#edfeff" stroke-linecap="round">
+        <path d="M0-94V94M-94 0H94M-64-64 64 64M64-64-64 64" stroke-width="2.2" opacity=".92"/>
+        <path d="M-31-86 31 86M-86-31 86 31M31-86-31 86M86-31-86 31" stroke-width="1" opacity=".55"/>
+      </g>
+      <circle r="14" fill="#ffffff" filter="url(#softGlow)"/>
+      <circle r="5" fill="#ffffff"/>
+    </g>
+
+    <g fill="#f2feff">
+      <circle cx="64" cy="744" r="3.8" opacity=".32"/>
+      <circle cx="171" cy="826" r="2.1" opacity=".24"/>
+      <circle cx="238" cy="764" r="4.4" opacity=".2"/>
+      <circle cx="347" cy="852" r="2.5" opacity=".3"/>
+      <circle cx="477" cy="789" r="4.2" opacity=".2"/>
+      <circle cx="593" cy="866" r="3" opacity=".24"/>
+      <circle cx="716" cy="738" r="4.5" opacity=".18"/>
+      <circle cx="742" cy="880" r="2.4" opacity=".3"/>
+      <circle cx="116" cy="922" r="2.1" opacity=".24"/>
+      <circle cx="528" cy="934" r="3.7" opacity=".2"/>
+    </g>
+
+    <path d="M0 884c120-29 236-35 349-8 113 27 237 31 451-26v150H0Z" fill="#02080c" opacity=".78"/>
+
+    <text x="400" y="884" text-anchor="middle" fill="#e9fcff" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-style="italic" letter-spacing="1">Merry Christmas</text>
+    <text x="400" y="921" text-anchor="middle" fill="#aedce9" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="4" opacity=".72">A LITTLE LIGHT FOR YOU</text>
+    <path d="M320 944h160" stroke="#c3f2ff" stroke-opacity=".34" stroke-width="1"/>
+  </g>
+
+  <rect x=".75" y=".75" width="798.5" height="998.5" rx="7.25" fill="none" stroke="#c7f5ff" stroke-opacity=".22" stroke-width="1.5"/>
+</svg>
